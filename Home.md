@@ -1,8 +1,5 @@
 Welcome to the balta-io-repo wiki!
 
 
-# UEUN
-
-## TOP
-
-### FEAR THE DEER
+# É a wiki papa 🧍‍♂️ 
+**Maluquice?** Com toda certeza
